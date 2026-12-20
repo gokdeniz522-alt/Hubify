@@ -1,5 +1,5 @@
 {
-  "version": "0.7.9",
-  "downloadUrl": "https://github.com/gokdeniz522-alt/Hubify/releases/download/app/Hubify_0.7.9_x64-setup.exe",
-  "notes": "Arayüz iyileştirmeleri: kütüphanede favoriler, sıralama ve kompakt görünüm; yenilenen oyun detay sayfası (etiketler, sistem gereksinimleri, ilgili oyunlar, iskelet yükleme); yenilenen Ayarlar penceresi; Keşfet'te kategori ikonları ve boşluk düzeltmeleri; Steam yorumları yeni API'ye taşındı."
+  "version": "0.7.10",
+  "downloadUrl": "https://github.com/gokdeniz522-alt/Hubify/releases/download/app/Hubify_0.7.10_x64-setup.exe",
+  "notes": "GitHub lua yedekleme düzeltmesi: yeni token, artık steamtools.games/Ryuu/manuel/Lua.Tools ile eklenen oyunların lua dosyaları HubifyData reposuna otomatik yedekleniyor ve yükleme hataları loglanıyor."
 }
