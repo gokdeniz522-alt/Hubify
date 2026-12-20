@@ -1,5 +1,5 @@
 {
-  "version": "0.7.8",
-  "downloadUrl": "https://github.com/gokdeniz522-alt/Hubify/releases/download/app/Hubify_0.7.8_x64-setup.exe",
-  "notes": "Yeni özellikler ve iyileştirmeler. Bulut kayıt tarafı CloudRedirect v2.7.0 (gokdeniz522-alt/SteamCloudRedirect) kaynağını kullanıyor."
+  "version": "0.7.9",
+  "downloadUrl": "https://github.com/gokdeniz522-alt/Hubify/releases/download/app/Hubify_0.7.9_x64-setup.exe",
+  "notes": "Arayüz iyileştirmeleri: kütüphanede favoriler, sıralama ve kompakt görünüm; yenilenen oyun detay sayfası (etiketler, sistem gereksinimleri, ilgili oyunlar, iskelet yükleme); yenilenen Ayarlar penceresi; Keşfet'te kategori ikonları ve boşluk düzeltmeleri; Steam yorumları yeni API'ye taşındı."
 }
